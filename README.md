@@ -26,5 +26,5 @@ IT and homelab enthusiast based in Ireland. I design, run and secure my own smal
 
 | Project | What it does |
 |---|---|
-| **homelab-dashboard** _(public soon)_ | One secure page for Proxmox, PBS, Portainer, UniFi, Home Assistant and Pulse. FastAPI, HTTPS, 2FA, read-only APIs. |
+| [**homelab-dashboard**](https://github.com/ojplayerone/homelab-dashboard) | One self-hosted page for Proxmox VE, PBS, Portainer, UniFi Network & Protect, Home Assistant and GitHub. FastAPI + Caddy, HTTPS, 2FA, idle sign-out, read-only APIs. |
 | _more coming_ | Small, documented tools for homelabs |
