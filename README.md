@@ -1,6 +1,10 @@
+<a href="https://ondrejgomola.com/"><img src="assets/banner.svg" alt="oj@lab:~$ whoami: Ondrej Gomola, IT infrastructure & support engineer in Dublin. I keep the servers up. Mostly." width="100%"></a>
+
 ### Hi, I'm Oj 👋
 
-IT and homelab enthusiast based in Ireland. I design, run and secure my own small datacenter at home and use it to build real-world infrastructure skills.
+IT infrastructure and support engineer in Dublin, working with Windows and macOS endpoints, Microsoft 365, Azure and site networking at a regulated medical technology site. At home I design, run and secure my own small datacenter, and use it to build real-world infrastructure skills. I test failover by pulling cables and write up what I learn, mistakes included.
+
+**🌐 [ondrejgomola.com](https://ondrejgomola.com/)** · **📝 [Lab notes](https://ondrejgomola.com/lab-notes/)** · **🗄️ [Homelab tour](https://ondrejgomola.com/homelab)** · **📄 [CV](https://ondrejgomola.com/cv)** · **💼 [LinkedIn](https://www.linkedin.com/in/ondrejgomola/)**
 
 **What I work on**
 - 3-node **Proxmox VE** cluster with HA, ZFS replication and automated rolling updates
@@ -16,6 +20,8 @@ IT and homelab enthusiast based in Ireland. I design, run and secure my own smal
 ![Ubiquiti](https://img.shields.io/badge/UniFi-0559C9?logo=ubiquiti&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?logo=microsoft&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?logo=homeassistant&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -26,5 +32,14 @@ IT and homelab enthusiast based in Ireland. I design, run and secure my own smal
 
 | Project | What it does |
 |---|---|
-| [**Labsight**](https://github.com/ojplayerone/labsight) | One self-hosted page for Proxmox VE, PBS, Portainer, UniFi Network & Protect, Home Assistant and GitHub. FastAPI + Caddy, HTTPS, 2FA, idle sign-out, read-only APIs. |
+| [**Labsight**](https://github.com/ojplayerone/labsight) | One self-hosted page for Proxmox VE, PBS, Portainer, UniFi Network & Protect, Home Assistant, GitHub and websites, with alerts. FastAPI + Caddy, HTTPS, 2FA, idle sign-out, read-only APIs. |
+| [**ondrejgomola.com**](https://ondrejgomola.com/) | My portfolio and lab notes. Static HTML/CSS/JS on Cloudflare Workers, strict CSP, no cookies, and an interactive terminal with zsh, PowerShell and CMD. |
 | _more coming_ | Small, documented tools for homelabs |
+
+**Recent lab notes**
+- [Pulling the cable on purpose](https://ondrejgomola.com/lab-notes/pulling-the-cable-on-purpose): testing Proxmox HA failover for real
+- [From GoDaddy to Cloudflare in one evening](https://ondrejgomola.com/lab-notes/godaddy-to-cloudflare-in-one-evening)
+- [Least privilege for API tokens](https://ondrejgomola.com/lab-notes/least-privilege-for-api-tokens)
+- [Encrypted backups with Proxmox Backup Server](https://ondrejgomola.com/lab-notes/encrypted-backups-with-pbs)
+
+<sub>📫 ogomola@proton.me · Try <code>quiz</code> in the terminal on <a href="https://ondrejgomola.com/">my homepage</a>.</sub>
