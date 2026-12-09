@@ -33,13 +33,14 @@ IT infrastructure and support engineer in Dublin, working with Windows and macOS
 | Project | What it does |
 |---|---|
 | [**Labsight**](https://github.com/ojplayerone/labsight) | One self-hosted page for Proxmox VE, PBS, Portainer, UniFi Network & Protect, Home Assistant, GitHub and websites, with alerts. FastAPI + Caddy, HTTPS, 2FA, idle sign-out, read-only APIs. |
+| [**labsight-mcp**](https://github.com/ojplayerone/labsight-mcp) | Read-only MCP server that lets Claude check the lab through Labsight. No write tools, no addresses or alarm data, full threat model. |
 | [**ondrejgomola.com**](https://ondrejgomola.com/) | My portfolio and lab notes. Static HTML/CSS/JS on Cloudflare Workers, strict CSP, no cookies, and an interactive terminal with zsh, PowerShell and CMD. |
 | _more coming_ | Small, documented tools for homelabs |
 
 **Recent lab notes**
+- [Giving Claude read-only eyes on my homelab](https://ondrejgomola.com/lab-notes/read-only-eyes-for-claude): an MCP server that can look but never touch
 - [Pulling the cable on purpose](https://ondrejgomola.com/lab-notes/pulling-the-cable-on-purpose): testing Proxmox HA failover for real
 - [From GoDaddy to Cloudflare in one evening](https://ondrejgomola.com/lab-notes/godaddy-to-cloudflare-in-one-evening)
 - [Least privilege for API tokens](https://ondrejgomola.com/lab-notes/least-privilege-for-api-tokens)
-- [Encrypted backups with Proxmox Backup Server](https://ondrejgomola.com/lab-notes/encrypted-backups-with-pbs)
 
 <sub>📫 ogomola@proton.me · Try <code>quiz</code> in the terminal on <a href="https://ondrejgomola.com/">my homepage</a>.</sub>
