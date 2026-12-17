@@ -34,6 +34,7 @@ IT infrastructure and support engineer in Dublin, working with Windows and macOS
 |---|---|
 | [**Labsight**](https://github.com/ojplayerone/labsight) | One self-hosted page for Proxmox VE, PBS, Portainer, UniFi Network & Protect, Home Assistant, GitHub and websites, with alerts. FastAPI + Caddy, HTTPS, 2FA, idle sign-out, read-only APIs. |
 | [**labsight-mcp**](https://github.com/ojplayerone/labsight-mcp) | Read-only MCP server that lets Claude check the lab through Labsight. No write tools, no addresses or alarm data, full threat model. |
+| [**proxmox-ha-tools**](https://github.com/ojplayerone/proxmox-ha-tools) | Safe reboots and rolling updates for a Proxmox VE HA cluster: moves passthrough VMs that can't live-migrate out of the way, brings them home after boot, updates one node at a time and stops at the first problem. Bash; dry run by default; tested in CI against a simulated cluster. |
 | [**nfs-heal**](https://github.com/ojplayerone/nfs-heal) | Self-healing for NFS mounts that go stale after a NAS update: remounts and restarts what depends on them, and leaves slow or busy mounts alone. Bash + systemd; runs on Proxmox VE, PBS and Docker hosts. |
 | [**ondrejgomola.com**](https://ondrejgomola.com/) | My portfolio and lab notes. Static HTML/CSS/JS on Cloudflare Workers, strict CSP, no cookies, and an interactive terminal with zsh, PowerShell and CMD. |
 | _more coming_ | Small, documented tools for homelabs |
