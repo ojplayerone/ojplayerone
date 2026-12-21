@@ -32,8 +32,8 @@ IT infrastructure and support engineer in Dublin, working with Windows and macOS
 
 | Project | What it does |
 |---|---|
-| [**Labsight**](https://github.com/ojplayerone/labsight) | One self-hosted page for Proxmox VE, PBS, Portainer, UniFi Network & Protect, Home Assistant, GitHub and websites, with alerts. FastAPI + Caddy, HTTPS, passkeys and 2FA, installable on a phone, read-only APIs. |
-| [**labsight-mcp**](https://github.com/ojplayerone/labsight-mcp) | Read-only MCP server that lets Claude check the lab through Labsight. No write tools, no addresses or alarm data, full threat model. |
+| [**Labsight**](https://github.com/ojplayerone/labsight) | One self-hosted page for Proxmox VE, PBS, Portainer, UniFi Network & Protect, Home Assistant, GitHub and websites, with alerts and a live topology map (network, compute, storage, power). FastAPI + Caddy, HTTPS, passkeys and 2FA, installable on a phone, read-only APIs. |
+| [**labsight-mcp**](https://github.com/ojplayerone/labsight-mcp) | Read-only MCP server that lets Claude check the lab through Labsight, including "what goes down if this fails?". No write tools, no addresses or alarm data, full threat model. |
 | [**proxmox-ha-tools**](https://github.com/ojplayerone/proxmox-ha-tools) | Safe reboots and rolling updates for a Proxmox VE HA cluster: moves passthrough VMs that can't live-migrate out of the way, brings them home after boot, updates one node at a time and stops at the first problem. Bash; dry run by default; tested in CI against a simulated cluster. |
 | [**homelab-runbooks**](https://github.com/ojplayerone/homelab-runbooks) | Runbooks and blameless incident write-ups from the lab (Proxmox HA on ZFS replication, monthly updates, key-only SSH; a stale-NFS backup failure, Wi-Fi drops on node reboots), plus templates. CI fails on private IPs or secrets. |
 | [**nfs-heal**](https://github.com/ojplayerone/nfs-heal) | Self-healing for NFS mounts that go stale after a NAS update: remounts and restarts what depends on them, and leaves slow or busy mounts alone. Bash + systemd; runs on Proxmox VE, PBS and Docker hosts. |
@@ -41,6 +41,8 @@ IT infrastructure and support engineer in Dublin, working with Windows and macOS
 | _more coming_ | Small, documented tools for homelabs |
 
 **Recent lab notes**
+- [A map that draws itself](https://ondrejgomola.com/lab-notes/a-map-that-draws-itself): my dashboard draws the lab, and an AI checks the map against my inventory
+- [A flight recorder for my homelab](https://ondrejgomola.com/lab-notes/a-flight-recorder-for-my-homelab): recording every config change, and the two bugs the first real run found
 - [Passkeys don't do IP addresses](https://ondrejgomola.com/lab-notes/passkeys-dont-do-ip-addresses): my dashboard on the phone's home screen, and the iPhone setting that "installed" isn't
 - [The reboot that knocked my cameras off Wi-Fi](https://ondrejgomola.com/lab-notes/the-reboot-that-knocked-my-cameras-off-wifi): blaming Home Assistant, then finding a network loop
 - [Spring-cleaning who can touch my cluster](https://ondrejgomola.com/lab-notes/who-can-touch-my-cluster): removing access nobody used, and chasing a leaked password
