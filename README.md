@@ -4,7 +4,7 @@
 
 IT infrastructure and support engineer in Dublin, working with Windows and macOS endpoints, Microsoft 365, Azure and site networking at a regulated medical technology site. At home I design, run and secure my own small datacenter, and use it to build real-world infrastructure skills. I test failover by pulling cables and write up what I learn, mistakes included.
 
-**🌐 [ondrejgomola.com](https://ondrejgomola.com/)** · **📝 [Lab notes](https://ondrejgomola.com/lab-notes/)** · **🗄️ [Homelab tour](https://ondrejgomola.com/homelab)** · **📄 [CV](https://ondrejgomola.com/cv)** · **💼 [LinkedIn](https://www.linkedin.com/in/ondrejgomola/)**
+**🌐 [ondrejgomola.com](https://ondrejgomola.com/)** · **🏔️ [everestlab.ai](https://everestlab.ai)** · **📝 [Lab notes](https://ondrejgomola.com/lab-notes/)** · **🗄️ [Homelab tour](https://ondrejgomola.com/homelab)** · **📄 [CV](https://ondrejgomola.com/cv)** · **💼 [LinkedIn](https://www.linkedin.com/in/ondrejgomola/)**
 
 **What I work on**
 - 3-node **Proxmox VE** cluster with HA, ZFS replication and automated rolling updates
@@ -28,11 +28,20 @@ IT infrastructure and support engineer in Dublin, working with Windows and macOS
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
-**Projects**
+**EverestLab: three platforms for people who run their own servers**
+
+Website: [everestlab.ai](https://everestlab.ai) · GitHub: [everestlab-ai](https://github.com/everestlab-ai)
+
+| Platform | What it does | Status |
+|---|---|---|
+| [**Labsight**](https://github.com/ojplayerone/labsight) | See your whole lab from one place: Proxmox VE, PBS, Portainer, UniFi Network & Protect, Home Assistant, GitHub and websites, with alerts, a live topology map (network, compute, storage, power) and two years of history as charts. FastAPI + Caddy, HTTPS, passkeys and 2FA, read-only APIs. | ready to use |
+| [**SouthCol**](https://everestlab.ai/#southcol) | Check your oxygen before the summit: records every change in Proxmox VE and restores backups in a sandbox to prove that they boot. | runs in my lab, code not public yet |
+| [**Crevasse**](https://everestlab.ai/#crevasse) | Find the cracks before you fall in: security checks for small infrastructure, with a focus on post-quantum security. | in design |
+
+**More projects**
 
 | Project | What it does |
 |---|---|
-| [**Labsight**](https://github.com/ojplayerone/labsight) | One self-hosted page for Proxmox VE, PBS, Portainer, UniFi Network & Protect, Home Assistant, GitHub and websites, with alerts, a live topology map (network, compute, storage, power) and two years of history as charts. FastAPI + Caddy, HTTPS, passkeys and 2FA, installable on a phone, read-only APIs. |
 | [**labsight-mcp**](https://github.com/ojplayerone/labsight-mcp) | Read-only MCP server that lets Claude check the lab through Labsight, including "what goes down if this fails?" and "what happened during this morning's updates?". No write tools, no addresses or alarm data, full threat model. |
 | [**proxmox-ha-tools**](https://github.com/ojplayerone/proxmox-ha-tools) | Safe reboots and rolling updates for a Proxmox VE HA cluster: moves passthrough VMs that can't live-migrate out of the way, brings them home after boot, updates one node at a time and stops at the first problem. Bash; dry run by default; tested in CI against a simulated cluster. |
 | [**homelab-runbooks**](https://github.com/ojplayerone/homelab-runbooks) | Runbooks and blameless incident write-ups from the lab (Proxmox HA on ZFS replication, monthly updates, key-only SSH; a stale-NFS backup failure, Wi-Fi drops on node reboots), plus templates. CI fails on private IPs or secrets. |
