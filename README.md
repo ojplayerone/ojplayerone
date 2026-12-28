@@ -36,7 +36,7 @@ Website: [everestlab.ai](https://everestlab.ai) · GitHub: [everestlab-ai](https
 |---|---|---|
 | [**Labsight**](https://github.com/ojplayerone/labsight) | See your whole lab from one place: Proxmox VE, PBS, Portainer, UniFi Network & Protect, Home Assistant, GitHub and websites, with alerts, a live topology map (network, compute, storage, power) and two years of history as charts. FastAPI + Caddy, HTTPS, passkeys and 2FA, read-only APIs. | ready to use |
 | [**SouthCol**](https://everestlab.ai/#southcol) | Check your oxygen before the summit: records every change in Proxmox VE and restores backups in a sandbox to prove that they boot. | runs in my lab, code not public yet |
-| [**Crevasse**](https://everestlab.ai/#crevasse) | Find the cracks before you fall in: security checks for small infrastructure, with a focus on post-quantum security. | in design |
+| [**Crevasse**](https://everestlab.ai/#crevasse) | Find the cracks before you fall in: daily checks for connections that a quantum computer could open later, and for known vulnerabilities on Debian and Ubuntu. | runs in my lab, code not public yet |
 
 **More projects**
 
@@ -50,11 +50,11 @@ Website: [everestlab.ai](https://everestlab.ai) · GitHub: [everestlab-ai](https
 | _more coming_ | Small, documented tools for homelabs |
 
 **Recent lab notes**
+- [My security checker was wrong on day one](https://ondrejgomola.com/lab-notes/my-security-checker-was-wrong-on-day-one): 18 good results, one missed kernel, and why every tool needs a second opinion
 - [My homelab has a memory now](https://ondrejgomola.com/lab-notes/my-homelab-has-a-memory-now): two years of history in my dashboard, and its first job explaining my own morning
 - [A map that draws itself](https://ondrejgomola.com/lab-notes/a-map-that-draws-itself): my dashboard draws the lab, and an AI checks the map against my inventory
 - [A flight recorder for my homelab](https://ondrejgomola.com/lab-notes/a-flight-recorder-for-my-homelab): recording every config change, and the two bugs the first real run found
 - [Passkeys don't do IP addresses](https://ondrejgomola.com/lab-notes/passkeys-dont-do-ip-addresses): my dashboard on the phone's home screen, and the iPhone setting that "installed" isn't
 - [The reboot that knocked my cameras off Wi-Fi](https://ondrejgomola.com/lab-notes/the-reboot-that-knocked-my-cameras-off-wifi): blaming Home Assistant, then finding a network loop
-- [Spring-cleaning who can touch my cluster](https://ondrejgomola.com/lab-notes/who-can-touch-my-cluster): removing access nobody used, and chasing a leaked password
 
 <sub>📫 ogomola@proton.me · Try <code>quiz</code> in the terminal on <a href="https://ondrejgomola.com/">my homepage</a>.</sub>
