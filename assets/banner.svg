@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Terminal: oj@lab whoami, Ondrej Gomola, IT infrastructure and support engineer in Dublin. I keep the servers up. Mostly.">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Terminal: oj@lab whoami, Ondrej Gomola, IT infrastructure and support engineer in Dublin. Built with AI. Broken by me. Fixed by both.">
   <style>
     .m { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 17px; }
     .p { fill: #7ee787; } .d { fill: #8b949e; } .t { fill: #c9d1d9; } .s { fill: #f0f6fc; font-weight: 700; } .a { fill: #d29922; }
@@ -16,7 +16,7 @@
   <text x="28" y="140" class="m t">IT infrastructure &amp; support engineer · Dublin, Ireland</text>
 
   <text x="28" y="182" class="m"><tspan class="p">oj@lab</tspan><tspan class="d">:~$ </tspan><tspan class="t">cat ~/homelab/status</tspan></text>
-  <text x="28" y="210" class="m t">3-node Proxmox HA · UniFi 10 GbE · <tspan class="a">●</tspan> I keep the servers up. Mostly.</text>
+  <text x="28" y="210" class="m t">3-node Proxmox HA · UniFi 10 GbE · <tspan class="a">●</tspan> Built with AI. Broken by me. Fixed by both.</text>
 
   <text x="28" y="252" class="m"><tspan class="p">oj@lab</tspan><tspan class="d">:~$ </tspan></text>
   <rect x="133" y="237" width="10" height="20" fill="#7ee787">

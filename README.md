@@ -1,4 +1,4 @@
-<a href="https://ondrejgomola.com/"><img src="assets/banner.svg" alt="oj@lab:~$ whoami: Ondrej Gomola, IT infrastructure & support engineer in Dublin. I keep the servers up. Mostly." width="100%"></a>
+<a href="https://ondrejgomola.com/"><img src="assets/banner.svg" alt="oj@lab:~$ whoami: Ondrej Gomola, IT infrastructure & support engineer in Dublin. Built with AI. Broken by me. Fixed by both." width="100%"></a>
 
 ### Hi, I'm Oj 👋
 
