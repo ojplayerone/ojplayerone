@@ -50,11 +50,11 @@ Website: [everestlab.ai](https://everestlab.ai) · GitHub: [everestlab-ai](https
 | _more coming_ | Small, documented tools for homelabs |
 
 **Recent lab notes**
+- [It wasn't the meshing either](https://ondrejgomola.com/lab-notes/it-wasnt-the-meshing-either): two innocent suspects, one switch setting, and why one clean test isn't a fix
 - [My security checker was wrong on day one](https://ondrejgomola.com/lab-notes/my-security-checker-was-wrong-on-day-one): 18 good results, one missed kernel, and why every tool needs a second opinion
 - [My homelab has a memory now](https://ondrejgomola.com/lab-notes/my-homelab-has-a-memory-now): two years of history in my dashboard, and its first job explaining my own morning
 - [A map that draws itself](https://ondrejgomola.com/lab-notes/a-map-that-draws-itself): my dashboard draws the lab, and an AI checks the map against my inventory
 - [A flight recorder for my homelab](https://ondrejgomola.com/lab-notes/a-flight-recorder-for-my-homelab): recording every config change, and the two bugs the first real run found
 - [Passkeys don't do IP addresses](https://ondrejgomola.com/lab-notes/passkeys-dont-do-ip-addresses): my dashboard on the phone's home screen, and the iPhone setting that "installed" isn't
-- [The reboot that knocked my cameras off Wi-Fi](https://ondrejgomola.com/lab-notes/the-reboot-that-knocked-my-cameras-off-wifi): blaming Home Assistant, then finding a network loop
 
 <sub>📫 ogomola@proton.me · Try <code>quiz</code> in the terminal on <a href="https://ondrejgomola.com/">my homepage</a>.</sub>
